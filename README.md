@@ -46,7 +46,7 @@ The final goal is to build a platform where players can:
 
 ## 📦 Version
 
-**v0.1.3**
+**v1.0.0**
 
 ---
 
